@@ -55,6 +55,7 @@ AI coding tools write Swift like it is 2020. They use `ObservableObject` when `@
 
 - [iOS HIG](https://github.com/johnrogers/claude-swift-engineering/tree/main/plugins/swift-engineering/skills/ios-hig) - Apple Human Interface Guidelines compliance checks.
 - [iOS 26 Platform](https://github.com/johnrogers/claude-swift-engineering/tree/main/plugins/swift-engineering/skills/ios-26-platform) - Platform APIs and patterns for iOS 26.
+- [Stringers](https://github.com/komako-workshop/stringers) - Curated library of 301 mobile UI design systems (`DESIGN.md`), 100 60fps SwiftUI animations, 166 real iPhone onboarding/paywall flows, 1,000 US App Store ASO teardowns, and an offline App Store review preflight scanner.
 
 ### App Frameworks
 
