@@ -67,6 +67,7 @@ AI coding tools write Swift like it is 2020. They use `ObservableObject` when `@
 - [App Store Changelog](https://github.com/Dimillian/Skills/tree/main/app-store-changelog) - Generate App Store release notes from Git history.
 - [GH Issue Fix Flow](https://github.com/Dimillian/Skills/tree/main/github) - End-to-end GitHub issue resolution with read, fix, build, test, and push.
 - [macOS SwiftPM Packaging](https://github.com/Dimillian/Skills/tree/main/macos-spm-app-packaging) - Scaffold, build, and package SwiftPM macOS apps without Xcode.
+- [App Store Screenshots](https://github.com/founden-bot/app-store-screenshots/tree/main/skills/app-store-screenshots) - Turn raw app screenshots into localized App Store pictures in every required size, checked against Apple's rules.
 
 ### Accessibility
 
