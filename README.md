@@ -55,6 +55,7 @@ AI coding tools write Swift like it is 2020. They use `ObservableObject` when `@
 
 - [iOS HIG](https://github.com/johnrogers/claude-swift-engineering/tree/main/plugins/swift-engineering/skills/ios-hig) - Apple Human Interface Guidelines compliance checks.
 - [iOS 26 Platform](https://github.com/johnrogers/claude-swift-engineering/tree/main/plugins/swift-engineering/skills/ios-26-platform) - Platform APIs and patterns for iOS 26.
+- [iOS Design Skills](https://github.com/sapientaste/ios-design-skills) - Checks Simulator screenshots for 11 signs of a generic interface, and builds SwiftUI animations that follow the finger and respect Reduce Motion.
 
 ### App Frameworks
 
