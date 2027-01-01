@@ -55,6 +55,7 @@ AI coding tools write Swift like it is 2020. They use `ObservableObject` when `@
 
 - [iOS HIG](https://github.com/johnrogers/claude-swift-engineering/tree/main/plugins/swift-engineering/skills/ios-hig) - Apple Human Interface Guidelines compliance checks.
 - [iOS 26 Platform](https://github.com/johnrogers/claude-swift-engineering/tree/main/plugins/swift-engineering/skills/ios-26-platform) - Platform APIs and patterns for iOS 26.
+- [iOS Design Audit](https://github.com/miguelangelxramirez/ios-design-audit) - Checks an iOS screen in Light, Dark, large text, and Increase Contrast, and reports visual issues.
 
 ### App Frameworks
 
@@ -89,6 +90,7 @@ AI coding tools write Swift like it is 2020. They use `ObservableObject` when `@
 - [awesome-copilot MCP](https://github.com/github/awesome-copilot) - Search and install agents, skills, and MCP servers from GitHub.
 - [MCP Swift SDK](https://github.com/modelcontextprotocol/swift-sdk) - Official Swift SDK for building MCP servers and clients.
 - [Swift Patterns MCP](https://github.com/efremidze/swift-patterns-mcp) - Swift and SwiftUI best practices from leading iOS developers with intelligent search across YouTube, Patreon, and other sources.
+- [QUARE MCP](https://github.com/miguelangelxramirez/quare-mcp) - Hands UI annotations made inside an iOS app on iPhone or Simulator to coding agents. Requires the paid QUARE Mac app, which has a free trial.
 
 ## Tools
 
