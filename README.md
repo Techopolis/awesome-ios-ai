@@ -89,6 +89,7 @@ AI coding tools write Swift like it is 2020. They use `ObservableObject` when `@
 - [awesome-copilot MCP](https://github.com/github/awesome-copilot) - Search and install agents, skills, and MCP servers from GitHub.
 - [MCP Swift SDK](https://github.com/modelcontextprotocol/swift-sdk) - Official Swift SDK for building MCP servers and clients.
 - [Swift Patterns MCP](https://github.com/efremidze/swift-patterns-mcp) - Swift and SwiftUI best practices from leading iOS developers with intelligent search across YouTube, Patreon, and other sources.
+- [Appcanto MCP](https://github.com/Younkyum/appcanto-mcp) - Remote Streamable HTTP MCP server for querying App Store Connect revenue, payouts, reviews, and ASO rankings alongside Google Play, AdMob, AdSense, and GA4 from Claude Code or Cursor.
 
 ## Tools
 
